@@ -29,7 +29,7 @@ public class Wrappers {
    }
    // Enter text into a field
    public void enterText(By locator, String text) {
-       WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+       WebElement element = wait.until(ExpectedConditions.elementToBeClickable(locator));
        element.clear();
        element.sendKeys(text);
    }
